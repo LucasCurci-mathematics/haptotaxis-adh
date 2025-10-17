@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<computation name = "test" output_file = "1">
+  <physics>
+    <diffusion rho = "1" p = "0.2" integrin = "1"></diffusion>
+    <free_energy delta0 = "0.5" mu = "0.1" radius = "15" sigma = "0" activation = "1"></free_energy>
+    <relaxation global = "0.1" inner = "0.4"></relaxation>
+    <convection rho_const = "3.0" rho = "30" p = "0"></convection>
+    <p_creation strength_const = "1.5" strength = "0" regularization = "0"></p_creation>
+    <switch relaxation = "1"></switch>
+  </physics>
+  <adhesion>
+    <integrin_coeff a_on = "0.01" a_off = "0" IL_max = "10" d_out = "1" d2_out = "1"></integrin_coeff>
+    <integrin_linking h_band_1 = "0.01"  h_band_2 = '0' h_band_3 = '0' v_band_1 = '0.0' v_band_2 = '0.0' v_band_3 = '0'></integrin_linking>
+    <adhesion_conv h_band_1 = '0' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></adhesion_conv>
+    <actin_pol h_band_1 = '0' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></actin_pol>
+    <contractility h_band_1 = '0' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></contractility>
+    <adhesion_ligand h_band_1 = '10' h_band_2 = '1' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></adhesion_ligand>
+    <choice_setting Test_a_on = "False" Test_alpha = "False" Test_beta = "False" Test_sigma = "False" Test_ILmax = 'True' h_band = "False" v_band = "False" square_band = 'False' gradient_band = 'False'></choice_setting>
+    <choice_coupling propulsion = "True" polymerisation = "True"></choice_coupling>
+  </adhesion>
+  <simulation>
+    <time time_step = "0.01" max_time = "130"></time>
+    <space mesh_name = "rect2_5"  latex_mesh_name = "brect2\_6" coarsest= "0" finest = "-1" box_size_x = "100" box_size_y = "100" ></space>
+    <cell_init_position cell_cen_x = "25" cell_cen_y = "50" cell_stiffness = '0.01'></cell_init_position>
+    <save_times t0 = "10" t1 = "30" t2 = "60" t3 = "100" t_display = "100" ></save_times>
+    <init_cond u0 = "1" v0 = "0" I0 = "1" IL_0 = "0"></init_cond>
+    <colormap choice_colormap = 'Red_bicolor'></colormap>
+  </simulation>
+</computation>

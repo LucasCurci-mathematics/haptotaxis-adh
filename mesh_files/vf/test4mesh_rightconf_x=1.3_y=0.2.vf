@@ -1,0 +1,68 @@
+Maillage pour DD
+
+
+version
+4
+Nom du maillage
+test4mesh_rightconf_x=1.3_y=0.2.
+Infos sur le maillage
+Nombre de triangle
+6
+Nombre de quadrangles
+2
+Nombre d aretes
+17
+Nombre d aretes du bord
+8
+Nombre de sommets
+10
+Choix des centres
+F
+Sommets
+0.30000000000000004  0.2
+0.0  0.0
+0.0  0.5
+0.0  1.0
+0.5  1.0
+0.5  0.0
+1.5  0.0
+1.5  0.3
+1.5  1.0
+0.5  0.5
+Aretes
+6  8  1  8  1  1  1  1  1  1  1  1
+5  8  8  2  1  1  1  1  1  1  1  1
+1  6  3  7  1  1  1  1  1  1  1  1
+1  5  7  6  1  1  1  1  1  1  1  1
+1  2  3  4  1  1  1  1  1  1  1  1
+1  3  4  5  1  1  1  1  1  1  1  1
+1  4  5  6  1  1  1  1  1  1  1  1
+5  10  8  7  1  1  1  1  1  1  1  1
+6  10  8  7  1  1  1  1  1  1  1  1
+6  7  1  -1  1  1  1  1  1  1  1  1
+7  8  1  -1  1  1  1  1  1  1  1  1
+8  9  2  -1  1  1  1  1  1  1  1  1
+9  5  2  -1  1  1  1  1  1  1  1  1
+5  4  6  -1  1  1  1  1  1  1  1  1
+2  6  3  -1  1  1  1  1  1  1  1  1
+2  3  4  -1  1  1  1  1  1  1  1  1
+3  4  5  -1  1  1  1  1  1  1  1  1
+Triangles
+6  7  8
+5  9  8
+1  2  6
+1  2  3
+1  3  4
+1  4  5
+Quadrangles
+1  5  10  6
+6  10  5  8
+Aretes du bord
+6  7  -1  9
+7  8  -1  10
+8  9  -1  11
+9  5  -1  12
+5  4  -1  13
+2  6  -1  14
+2  3  -1  15
+3  4  -1  16

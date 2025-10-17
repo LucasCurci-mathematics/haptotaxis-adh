@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<computation name = "test" output_file = "1">
+  <simulation>
+    <test_time t = "130.0" ></test_time>
+    <test_config trajectory = "False" velocity = "False"  contouring = "False"  adhesion = "False" migration_plot = 'False' band_plot = 'False' fast_display_band = 'False' compare_two_plots = 'False' ></test_config>
+    <test_name Test1 = 'Test_ligand_mix=10_0.0001_gradient_1' Test2 = 'Test_ligand_mix=10_0.0001_gradient_2' Test3 = 'Test_ligand_mix=10_0.0001_gradient_3' Test4 = 'Test_ligand_mix=10_0.0001_gradient_4' Test5 = '' Test6 = '' Test7 = '' Test8 = '' Test9 = '' Test10 =''></test_name>
+    <test_color color1 = '' color2 = '' color3 = '' color4 = '' color5 = '' color6 = '' color7 = '' color8 = '' color9 = '' color10 = '' ></test_color>
+    <test_legend legend1 = " " legend2 = " " legend3 = ' ' legend4 = ' ' legend5 = '' legend6 = '' legend7 = '' legend8 = '' legend9 = '' legend10 = ''></test_legend>
+    <test_box box_x = '200' box_y = '100'></test_box>
+    <test_title title = '' ></test_title>
+    <test_param test_detachment = 'False' test_creation = 'False' test_propulsion = 'False' test_pol = 'False' test_contractility = 'False' test_ligand = 'True' test_angles = 'False' 	test_pentes_gradient = 'False' ></test_param>
+    <test_colormap colormap = 'Red_gradient' ></test_colormap>
+    <test_directory rep_result = ''></test_directory>
+  </simulation>
+</computation>

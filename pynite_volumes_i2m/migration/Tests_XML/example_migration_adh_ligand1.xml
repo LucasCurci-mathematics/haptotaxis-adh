@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<computation name = "test" output_file = "10">
+  <physics>
+    <diffusion rho = "1" p = "0.2" integrin = "1"></diffusion>
+    <free_energy delta0 = "0.5" mu = "0.1" radius = "15" sigma = "0.3" activation = "1"></free_energy>
+    <relaxation global = "0.1" inner = "0.4"></relaxation>
+    <convection rho_const = "3.0" rho = "5" p = "0.9"></convection>
+    <p_creation strength_const = "1.6" strength = "30" regularization = "37.25"></p_creation>
+    <switch relaxation = "1"></switch>
+  </physics>
+  <adhesion>
+    <adhesion_creation h_band_1 = "0.1"  h_band_2 = '0' h_band_3 = '0' v_band_1 = '0.0' v_band_2 = '0.0' v_band_3 = '0'></adhesion_creation>
+    <adhesion_detachment h_band_1 = "0.03"  h_band_2 = '0' h_band_3 = '0' v_band_1 = '0.0' v_band_2 = '0.0' v_band_3 = '0'></adhesion_detachment>
+    <integrin_coeff a_on = "0.1" a_off = "0.01" AL_max = "10" d2 = "0" d_out = "1" d2_out = "1"></integrin_coeff>
+    <adhesion_conv h_band_1 = '30' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></adhesion_conv>
+    <actin_pol h_band_1 = '1.6' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></actin_pol>
+    <contractility h_band_1 = '0.3' h_band_2 = '0' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></contractility>
+    <adhesion_ligand h_band_1 = '0.0001' h_band_2 = '10' h_band_3 = '0' v_band_1 = '0' v_band_2 = '0' v_band_3 = '0' ></adhesion_ligand>
+    <choice_setting Test_d = "False" Test_a0 = "False" Test_alpha = "False" Test_beta = "False" Test_sigma = "False" Test_ALmax = 'True' h_band = "False" v_band = "False" square_band = 'False' gradient_band = 'True'></choice_setting>
+    <choice_coupling propulsion = "True" polymerisation = "True"></choice_coupling>
+  </adhesion>
+  <simulation>
+    <time time_step = "0.1" max_time = "150"></time>
+    <space mesh_name = "brect2_5"  latex_mesh_name = "brect2\_5" coarsest= "0" finest = "-1" box_size_x = "100" box_size_y = "100" ></space>
+    <cell_init_position cell_cen_x = "25" cell_cen_y = "50" cell_stiffness = '0.01'></cell_init_position>
+    <save_times t0 = "10" t1 = "20" t2 = "30" t3 = "40" t_display = "10" ></save_times>
+    <init_cond u0 = "1" v0 = "0" A0 = "0.0" AL_0 = "0"></init_cond>
+    <colormap choice_colormap = 'Red_gradient'></colormap>
+  </simulation>
+</computation>

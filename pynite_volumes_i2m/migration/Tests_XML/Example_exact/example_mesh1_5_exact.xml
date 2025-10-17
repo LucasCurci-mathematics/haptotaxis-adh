@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<computation name = "test" output_file = "5">
+  <physics>
+    <diffusion rho = "1" p = "0.2" adh = "1"></diffusion>
+    <free_energy delta0 = "0.5" mu = "0.1" radius = "15" sigma = "0.3" activation = "1"></free_energy>
+    <relaxation global = "0.1" inner = "0.4"></relaxation>
+    <adhesion creation = "0.02" reinforcement = "1.5" saturation = "1"></adhesion>
+    <convection rho_const = "0" rho = "1" p = "1"></convection>
+    <p_creation strength = "1" regularization = "37.25"></p_creation>
+    <switch relaxation = "1"></switch>
+  </physics>
+  <simulation>
+    <time time_step = "0.0001" max_time = "0.01"></time>
+    <space mesh_name = "mesh1" latex_mesh_name = "mesh1" coarsest= "1" finest = "6" box_size_x = "1" box_size_y = "1" ></space>
+    <save_times t0 = "0.5" t1 = "1" t2 = "2" t3 = "10" ></save_times>
+  </simulation>
+  <exact>
+    <rho expr_rho = "exp(-2*np.pi*T)*sin(np.pi*X)*sin(np.pi*Y)" latex_rho = "$e^{-2 \pi t} \sin( \pi x) \sin(\pi y)$  " > </rho>
+    <u  expr_u = "1+X**2+Y**2" latex_u = "$1 + x + y$"  > </u>
+    <v  expr_v = "1+X**2+Y**2" latex_v = "$1 + x + y$" > </v>
+    <adh expr_adh = "exp(-2*np.pi*T)*sin(np.pi*X)*sin(np.pi*Y)" latex_adh = "$e^{-2 \pi t} \sin( \pi x) \sin(\pi y)$  " > </adh>
+  </exact>
+</computation>
